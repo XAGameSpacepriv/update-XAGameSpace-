@@ -2,7 +2,7 @@
   "latest": 53,
   "min": 53,
   "name": "3.3.0",
-  "notes": "Versi 3.3.0: masa berlaku VIP tampil di panel akun, VIP mati otomatis saat habis, dan perbaikan dari 3.1.0.",
+  "notes": "Versi 3.3.0: AI Performa, AI Render, dan AI Ultimate (VIP) di menu OPTIMAL dengan tombol matikan; tweak AI tidak di-reset saat game ditutup; log crash di layar awal (salin, kirim, unduh); panel dan animasi hanya muncul saat game di depan; latar beranda lebih stabil; reset jaringan lebih jelas; masa berlaku VIP di panel akun; ANGLE di-reset saat game ditutup.",
   "link": "https://simfile.co/d/2N2KIqSgOrkt",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
