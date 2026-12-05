@@ -1,8 +1,8 @@
 {
-  "latest": 52,
-  "min": 50,
-  "name": "3.2.0",
-  "notes": "Versi 3.2.0: masa berlaku VIP tampil di panel akun, VIP mati otomatis saat habis, dan perbaikan dari 3.1.0.",
+  "latest": 54,
+  "min": 54,
+  "name": "3.4.0",
+  "notes": "Versi 3.4.0: masa berlaku VIP tampil di panel akun, VIP mati otomatis saat habis, dan perbaikan dari 3.1.0.",
   "link": "https://simfile.co/d/DBGy0tYbEYqz",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
