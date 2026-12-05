@@ -1,7 +1,8 @@
 {
-  "latest": 49,
-  "name": "2.9.0",
-  "notes": "Versi 2.9.0: menu Control Panel, Core control, mode Xiaomi, dan perbaikan CPU.",
-  "link": "https://github.com/XAGameSpacepriv/update-XAGameSpace-/releases",
+  "latest": 52,
+  "min": 50,
+  "name": "3.2.0",
+  "notes": "Versi 3.2.0: masa berlaku VIP tampil di panel akun, VIP mati otomatis saat habis, dan perbaikan dari 3.1.0.",
+  "link": "https://simfile.co/d/DBGy0tYbEYqz",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
