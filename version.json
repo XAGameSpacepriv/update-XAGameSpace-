@@ -1,8 +1,8 @@
 {
-  "latest": 54,
-  "min": 54,
-  "name": "3.4.0",
+  "latest": 55,
+  "min": 55,
+  "name": "3.5.0",
   "notes": "Versi 3.4.0: panel overlay selalu memakai mp4 yang sama dengan latar beranda; notifikasi saat AI diterapkan di OPTIMAL dan saat game dibuka dengan AI aktif; reset jaringan kini melaporkan hasil dengan jelas; tweak AI tidak di-reset saat game ditutup; panel dan animasi hanya muncul saat game di depan; perbaikan latar beranda dan log crash.",
-  "link": "https://simfile.co/d/iMZdZ9bt5Dbl",
+  "link": "https://simfile.co/d/vKfudwOENts0",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
