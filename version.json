@@ -1,7 +1,8 @@
 {
-  "latest": 57,
-  "min": 57,
+  "latest": 58,
+  "min": 55,
   "name": "3.7.0",
-  "notes": "Versi 3.7.0 dengan optimasi lebih maksimal untuk all android.",
+  "notes": "Versi 3.7.0: modul Texture (ANGLE) dibangun ulang dengan cara kerja yang terbukti jalan, tanpa langkah Unlock/Aktif manual, ANGLE hanya dipasang bila HP punya driver ANGLE dan Nonaktifkan menghapus semua pengaturan agar aplikasi tidak gagal dibuka; pilihan latar \"Anime (video)\" kini selalu memutar video default sistem dan terpisah dari video pilihan sendiri (ada tombol kembalikan ke default); latar beranda tidak lagi hitam/gelap (ada latar cadangan dan video otomatis pindah ke bawaan bila gagal diputar); beranda meminta ulang mode landscape bila jendela terbuka potret; Playlist 1 System berisi lagu STARBOY; otomasi jaringan diperbaiki agar ping tidak naik turun; efek render lama yang membuat tampilan cerah dihapus agar HP lebih ringan; panel dan animasi muncul di Android tanpa root/Shizuku lewat Akses penggunaan; tombol ✕ di popup untuk mematikan popup.",
   "link": "https://simfile.co/d/rtZDNCWYxS7k",
-  "channel": "https://whatsapp.co/0029Vb9oX42LikgFESrDLY1J"
+  "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
+}
