@@ -1,8 +1,8 @@
 {
-  "latest": 59,
-  "min": 59,
-  "name": "3.8.0",
-  "notes": "Versi 3.8.0: fitur baru VIP XA ENGINE V4 di menu OPTIMAL (CPU, GPU, SurfaceFlinger dan FPS, RAM, serta Thermal Cool dalam satu tombol, aktif otomatis saat game dibuka dan dikembalikan saat ditutup); mode Thermal Cool V4 menggantikan Longgar dan User space; SurfaceFlinger latensi rendah ditambah layer caching; kompilasi game sekali untuk buka lebih mulus; Pelicin Layar di menu Touch; renderer MoltenGL dan keterangan tiap renderer; crosshair dirapikan dengan model baru; AI Performa dan AI Render berjalan lewat Shizuku; Texture ANGLE lebih aman; latar beranda tidak lagi hitam; otomasi jaringan diperbaiki; tombol X di popup.",
-  "link": "https://simfile.co/d/iXXxvz61B4NI",
+  "latest": 60,
+  "min": 60,
+  "name": "3.9.0",
+  "notes": "Versi 3.9.0: fitur baru VIP XA ENGINE V4 di menu OPTIMAL (CPU, GPU, SurfaceFlinger dan FPS, RAM, serta Thermal Cool dalam satu tombol, aktif otomatis saat game dibuka dan dikembalikan saat ditutup); mode Thermal Cool V4 menggantikan Longgar dan User space; SurfaceFlinger latensi rendah ditambah layer caching; kompilasi game sekali untuk buka lebih mulus; Pelicin Layar di menu Touch; renderer MoltenGL dan keterangan tiap renderer; crosshair dirapikan dengan model baru; AI Performa dan AI Render berjalan lewat Shizuku; Texture ANGLE lebih aman; latar beranda tidak lagi hitam; otomasi jaringan diperbaiki; tombol X di popup.",
+  "link": "https://simfile.co/d/tSR1DEq9MUvq",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
