@@ -1,6 +1,6 @@
 {
   "latest": 63,
-  "min": 62,
+  "min": 63,
   "name": "4.1.0",
   "notes": "Versi 4.1.0: tombol IMPOR FILE VIP di menu AKUN (file .vip terenkripsi dari web lisensi: untuk semua perangkat atau 1 perangkat, dengan batas hari yang diatur; tidak bisa dibaca di aplikasi lain, dan tidak menimpa VIP yang masih lebih lama) dan layar VIP/AKUN dirapikan serta bisa di-scroll; kode lisensi lama tetap berfungsi; monitor melayang lengkap (CPU, GPU, RAM, baterai, suhu, Hz layar, jam) yang bisa digeser ke mana saja di layar dan ukurannya bisa diatur (Kecil, Sedang, Besar, Jumbo). Sudah termasuk perbaikan lag untuk HP low-end: Mode ringan otomatis di HP RAM 4 GB ke bawah, DPI tinggi ditolak di HP low-end, lantai CPU/GPU XA ENGINE lebih ringan dan dilepas saat game ditutup, dan XAGameSpace tidak menimpa setelan modul lain. Termasuk notifikasi ON/OFF hanya saat game dibuka dan keluar game, Touch Licin, XA ENGINE V4, renderer MoltenGL, dan crosshair yang dirapikan.",
   "link": "https://github.com/XAGameSpacepriv/update-XAGameSpace-/releases",
