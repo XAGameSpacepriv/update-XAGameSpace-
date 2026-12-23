@@ -1,8 +1,8 @@
 {
-  "latest": 60,
-  "min": 60,
-  "name": "3.9.0",
-  "notes": "Versi 3.9.0: fitur baru VIP XA ENGINE V4 di menu OPTIMAL (CPU, GPU, SurfaceFlinger dan FPS, RAM, serta Thermal Cool dalam satu tombol, aktif otomatis saat game dibuka dan dikembalikan saat ditutup); mode Thermal Cool V4 menggantikan Longgar dan User space; SurfaceFlinger latensi rendah ditambah layer caching; kompilasi game sekali untuk buka lebih mulus; Pelicin Layar di menu Touch; renderer MoltenGL dan keterangan tiap renderer; crosshair dirapikan dengan model baru; AI Performa dan AI Render berjalan lewat Shizuku; Texture ANGLE lebih aman; latar beranda tidak lagi hitam; otomasi jaringan diperbaiki; tombol X di popup.",
-  "link": "https://simfile.co/d/tSR1DEq9MUvq",
+  "latest": 63,
+  "min": 62,
+  "name": "4.1.0",
+  "notes": "Versi 4.1.0: tombol IMPOR FILE VIP di menu AKUN (file .vip terenkripsi dari web lisensi: untuk semua perangkat atau 1 perangkat, dengan batas hari yang diatur; tidak bisa dibaca di aplikasi lain, dan tidak menimpa VIP yang masih lebih lama) dan layar VIP/AKUN dirapikan serta bisa di-scroll; kode lisensi lama tetap berfungsi; monitor melayang lengkap (CPU, GPU, RAM, baterai, suhu, Hz layar, jam) yang bisa digeser ke mana saja di layar dan ukurannya bisa diatur (Kecil, Sedang, Besar, Jumbo). Sudah termasuk perbaikan lag untuk HP low-end: Mode ringan otomatis di HP RAM 4 GB ke bawah, DPI tinggi ditolak di HP low-end, lantai CPU/GPU XA ENGINE lebih ringan dan dilepas saat game ditutup, dan XAGameSpace tidak menimpa setelan modul lain. Termasuk notifikasi ON/OFF hanya saat game dibuka dan keluar game, Touch Licin, XA ENGINE V4, renderer MoltenGL, dan crosshair yang dirapikan.",
+  "link": "https://github.com/XAGameSpacepriv/update-XAGameSpace-/releases",
   "channel": "https://whatsapp.com/channel/0029Vb9oX42LikgFESrDLY1J"
 }
